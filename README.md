@@ -4,7 +4,7 @@
 
 PandaCord is a fork of [Equicord](https://github.com/Equicord/Equicord), which is a fork of [Vencord](https://github.com/Vendicated/Vencord), with over 300+ plugins.
 
-PandaCord - Seu futuro plug-in pra 【entity-Discord¦canonical_name=Discord】.
+PandaCord - Seu futuro plug-in pra Discord.
 
 ### Included Plugins
 
