@@ -1,17 +1,17 @@
 {
-    "name": "equicord",
+    "name": "pandacord",
     "version": "1.15.20.0",
     "private": "true",
-    "description": "The other cutest Discord client mod",
-    "homepage": "https://github.com/Equicord/Equicord#readme",
+    "description": "PandaCord - PandaCord - Seu futuro plug-in pra Discord",
+    "homepage": "https://github.com/PandaCord/Pandacord#readme",
     "bugs": {
-        "url": "https://github.com/Equicord/Equicord/issues"
+        "url": "https://github.com/PandaCord/Pandacord/issues"
     },
     "license": "GPL-3.0-or-later",
     "author": "Equicord",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/Equicord/Equicord.git"
+        "url": "git+https://github.com/PandaCord/Pandacord.git"
     },
     "scripts": {
         "build": "node --require=./scripts/suppressExperimentalWarnings.js scripts/build/build.mjs",
