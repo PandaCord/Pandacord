@@ -1,4 +1,4 @@
-# [<img src="assets/icon.png" width="40" align="left" alt="PandaCord">](https://github.com/PandaCord/Pandacord) PandaCord
+# [<img src="browser/icon.png" width="40" align="left" alt="PandaCord">](https://github.com/PandaCord/Pandacord) PandaCord
 
 [![Tests](https://github.com/PandaCord/Pandacord/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/PandaCord/Pandacord/actions/workflows/test.yml)
 
